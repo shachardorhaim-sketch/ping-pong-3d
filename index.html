@@ -4,6 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
 <title>פינג פונג</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800;900&display=swap">
 <style>
   :root {
     --ink: #eaf2ff;
@@ -14,7 +17,7 @@
   * { margin: 0; padding: 0; box-sizing: border-box; }
   html, body { height: 100%; overflow: hidden; background: #05070d; }
   body {
-    font-family: "Segoe UI", "Arial Hebrew", Arial, sans-serif;
+    font-family: "Heebo", "Segoe UI", "Arial Hebrew", Arial, sans-serif;
     color: var(--ink);
     -webkit-user-select: none;
     user-select: none;
@@ -200,6 +203,7 @@
 
     <div class="mHelp" id="mHelp"></div>
     <button id="mStart">התחל משחק</button>
+    <div style="margin-top:8px;font-size:11px;opacity:.45;text-align:center;" data-t="botVer">גרסת בוט 3</div>
     <div class="mFoot"><span data-t="bestRally">ראלי שיא:</span> <b id="mBest">0</b></div>
   </div>
 
@@ -310,7 +314,7 @@ const TR = {
     overP2: "שחקן 2 ניצח! <span>🏓</span>", overCpuWon: "המחשב ניצח",
     result: "התוצאה", waitRematch: "ממתין שהיריב יפתח משחק חדש…", pressNew: "לחץ <b>רווח</b> למשחק חדש.",
     serveP1: "שחקן 1 מגיש — לחץ <b>רווח</b>", serveYou: "התור שלך להגיש — לחץ <b>רווח</b>", serveP2: "שחקן 2 מגיש — לחץ <b>Enter</b>",
-    pause: "השהיה", sound: "צליל"
+    pause: "השהיה", sound: "צליל", botVer: "גרסת בוט 3"
   },
   en: {
     title: "Ping Pong", logo: "Ping <span>Pong</span>",
@@ -341,7 +345,7 @@ const TR = {
     overP2: "Player 2 wins! <span>🏓</span>", overCpuWon: "The computer won",
     result: "Score", waitRematch: "Waiting for your opponent to start a new game…", pressNew: "Press <b>Space</b> for a new game.",
     serveP1: "Player 1 serves — press <b>Space</b>", serveYou: "Your serve — press <b>Space</b>", serveP2: "Player 2 serves — press <b>Enter</b>",
-    pause: "Pause", sound: "Sound"
+    pause: "Pause", sound: "Sound", botVer: "Bot version 3"
   },
   ar: {
     title: "بينغ بونغ", logo: "بينغ <span>بونغ</span>",
@@ -372,7 +376,7 @@ const TR = {
     overP2: "فاز اللاعب 2! <span>🏓</span>", overCpuWon: "فاز الكمبيوتر",
     result: "النتيجة", waitRematch: "في انتظار أن يبدأ الخصم مباراة جديدة…", pressNew: "اضغط <b>مسافة</b> لمباراة جديدة.",
     serveP1: "اللاعب 1 يرسل — اضغط <b>مسافة</b>", serveYou: "دورك في الإرسال — اضغط <b>مسافة</b>", serveP2: "اللاعب 2 يرسل — اضغط <b>Enter</b>",
-    pause: "إيقاف مؤقت", sound: "الصوت"
+    pause: "إيقاف مؤقت", sound: "الصوت", botVer: "إصدار البوت 3"
   },
   zh: {
     title: "乒乓球", logo: "乒乓<span>球</span>",
@@ -403,7 +407,7 @@ const TR = {
     overP2: "玩家 2 获胜! <span>🏓</span>", overCpuWon: "电脑赢了",
     result: "比分", waitRematch: "等待对手开始新游戏…", pressNew: "按 <b>空格</b> 开始新游戏。",
     serveP1: "玩家 1 发球 — 按 <b>空格</b>", serveYou: "轮到你发球 — 按 <b>空格</b>", serveP2: "玩家 2 发球 — 按 <b>Enter</b>",
-    pause: "暂停", sound: "声音"
+    pause: "暂停", sound: "声音", botVer: "机器人版本 3"
   },
   es: {
     title: "Ping Pong", logo: "Ping <span>Pong</span>",
@@ -434,7 +438,7 @@ const TR = {
     overP2: "¡Gana el jugador 2! <span>🏓</span>", overCpuWon: "Ganó la computadora",
     result: "Resultado", waitRematch: "Esperando a que tu rival empiece otra partida…", pressNew: "Pulsa <b>Espacio</b> para una partida nueva.",
     serveP1: "Saca el jugador 1 — pulsa <b>Espacio</b>", serveYou: "Te toca sacar — pulsa <b>Espacio</b>", serveP2: "Saca el jugador 2 — pulsa <b>Enter</b>",
-    pause: "Pausa", sound: "Sonido"
+    pause: "Pausa", sound: "Sonido", botVer: "Versión del bot 3"
   },
   fr: {
     title: "Ping-pong", logo: "Ping <span>Pong</span>",
@@ -465,7 +469,7 @@ const TR = {
     overP2: "Le joueur 2 gagne ! <span>🏓</span>", overCpuWon: "L'ordinateur a gagné",
     result: "Score", waitRematch: "En attente que ton adversaire lance une nouvelle partie…", pressNew: "Appuie sur <b>Espace</b> pour une nouvelle partie.",
     serveP1: "Service du joueur 1 — appuie sur <b>Espace</b>", serveYou: "À toi de servir — appuie sur <b>Espace</b>", serveP2: "Service du joueur 2 — appuie sur <b>Entrée</b>",
-    pause: "Pause", sound: "Son"
+    pause: "Pause", sound: "Son", botVer: "Version du bot 3"
   },
   pt: {
     title: "Ping Pong", logo: "Ping <span>Pong</span>",
@@ -496,7 +500,7 @@ const TR = {
     overP2: "O jogador 2 venceu! <span>🏓</span>", overCpuWon: "O computador venceu",
     result: "Placar", waitRematch: "Esperando seu adversário começar um novo jogo…", pressNew: "Aperte <b>Espaço</b> para um novo jogo.",
     serveP1: "Jogador 1 saca — aperte <b>Espaço</b>", serveYou: "Sua vez de sacar — aperte <b>Espaço</b>", serveP2: "Jogador 2 saca — aperte <b>Enter</b>",
-    pause: "Pausa", sound: "Som"
+    pause: "Pausa", sound: "Som", botVer: "Versão do bot 3"
   },
   ru: {
     title: "Пинг-понг", logo: "Пинг-<span>понг</span>",
@@ -527,7 +531,7 @@ const TR = {
     overP2: "Игрок 2 победил! <span>🏓</span>", overCpuWon: "Компьютер победил",
     result: "Счёт", waitRematch: "Ждём, пока соперник начнёт новую игру…", pressNew: "Нажми <b>Пробел</b> для новой игры.",
     serveP1: "Подаёт игрок 1 — нажми <b>Пробел</b>", serveYou: "Твоя подача — нажми <b>Пробел</b>", serveP2: "Подаёт игрок 2 — нажми <b>Enter</b>",
-    pause: "Пауза", sound: "Звук"
+    pause: "Пауза", sound: "Звук", botVer: "Версия бота 3"
   },
   de: {
     title: "Ping Pong", logo: "Ping <span>Pong</span>",
@@ -558,7 +562,7 @@ const TR = {
     overP2: "Spieler 2 gewinnt! <span>🏓</span>", overCpuWon: "Der Computer hat gewonnen",
     result: "Ergebnis", waitRematch: "Warte, bis dein Gegner ein neues Spiel startet…", pressNew: "Drück die <b>Leertaste</b> für ein neues Spiel.",
     serveP1: "Spieler 1 schlägt auf — drück die <b>Leertaste</b>", serveYou: "Dein Aufschlag — drück die <b>Leertaste</b>", serveP2: "Spieler 2 schlägt auf — drück <b>Enter</b>",
-    pause: "Pause", sound: "Ton"
+    pause: "Pause", sound: "Ton", botVer: "Bot-Version 3"
   }
 };
 const LANGS = Object.keys(TR);
@@ -786,10 +790,13 @@ const GRAVITY = 7.2;
 const HALF_W = TABLE_W / 2;
 const HALF_L = TABLE_L / 2;
 
+// הבוט טועה כמו בן אדם. speed: מהירות היד. react: כמה שניות עד שהוא מתחיל לזוז.
+// err: כמה הוא מפספס את מקום הכדור, והרוחב של המחבט הוא 0.12 לכל צד.
+// slip: הסיכוי לכל מכה לשלוח את הכדור החוצה. spread: כמה פזור הוא מכוון. flight: כמה מהר הכדור שלו.
 const DIFFS = [
-  { name: t("easy"),   speed: 2.1, err: 0.34, react: 0.45, flight: 0.72 },
-  { name: t("medium"), speed: 3.2, err: 0.18, react: 0.72, flight: 0.62 },
-  { name: t("hard"),   speed: 4.4, err: 0.07, react: 0.92, flight: 0.54 }
+  { name: t("easy"),   speed: 1.45, react: 0.30, err: 0.105, slip: 0.05,  spread: 0.34, flight: 0.74 },
+  { name: t("medium"), speed: 1.8, react: 0.24, err: 0.090, slip: 0.04,  spread: 0.18, flight: 0.66 },
+  { name: t("hard"),   speed: 2.5, react: 0.14, err: 0.055, slip: 0.02,  spread: 0.07, flight: 0.56 }
 ];
 
 const game = {
@@ -820,7 +827,7 @@ const fx = { shake: 0, flash: 0, trail: [] };
 
 const ball = { p: [0, 0.3, 1.2], v: [0, 0, 0], spin: 0, rot: 0 };
 const me = { x: 0, y: 0.16, tx: 0, ty: 0.16, tilt: 0, swing: 0 };
-const cpu = { x: 0, y: 0.16, tx: 0, ty: 0.16, tilt: 0, swing: 0, think: 0 };
+const cpu = { x: 0, y: 0.16, tx: 0, ty: 0.16, tilt: 0, swing: 0, wait: 0, miss: 0, missY: 0 };
 
 /* ---------------------------------------------------------- audio ---- */
 let audioCtx = null, soundOn = store.get("sound", "1") !== "0";
@@ -1201,6 +1208,7 @@ function serve(who) {
   game.lastHit = who;
   game.bounceSide = null;
   game.phase = "rally";
+  if (who === "me") cpuReadsShot();
   sfx.paddle();
   if (who === "me") me.swing = 1; else cpu.swing = 1;
   updateHud();
@@ -1271,8 +1279,8 @@ function hitByPaddle(pad, padZ, isMe) {
   const human = isMe || game.mode !== "cpu";
   const dx = ball.p[0] - pad.x;
   const dy = ball.p[1] - pad.y;
-  const off = Math.hypot(dx, dy);
-  const reach = PAD_R + BALL_R + (human ? 0.035 : 0);
+  const off = Math.hypot(dx, human ? dy * 0.5 : dy);
+  const reach = PAD_R + BALL_R + (human ? 0.05 : 0);
   if (off > reach) return false;
 
   const power = 1 - clamp(off / reach, 0, 1) * 0.55;
@@ -1281,9 +1289,15 @@ function hitByPaddle(pad, padZ, isMe) {
   const T = clamp(baseT * (1.28 - 0.42 * power), 0.36, 0.85);
 
   const dirZ = isMe ? -1 : 1;
-  let aimX = clamp(dx * 5.2 + (human ? 0 : (Math.random() - 0.5) * 0.9), -HALF_W + 0.08, HALF_W - 0.08);
-  if (!human) aimX = clamp(aimX + (Math.random() - 0.5) * d.err * 2, -HALF_W + 0.08, HALF_W - 0.08);
-  const aimZ = dirZ * (0.3 + Math.random() * 0.9);
+  let aimX = clamp(human ? dx * 5.2 : dx * 2 + (Math.random() - 0.5) * 0.9, -HALF_W + 0.08, HALF_W - 0.08);
+  if (!human) aimX = clamp(aimX + (Math.random() - 0.5) * d.spread * 2, -HALF_W + 0.08, HALF_W - 0.08);
+  let aimZ = dirZ * (0.3 + Math.random() * 0.9);
+
+  // גם הבוט שולח לפעמים החוצה, וככל שהחילוף ארוך יותר זה קורה יותר
+  if (!human && Math.random() < d.slip * (1 + game.rallyCount * 0.05)) {
+    if (Math.random() < 0.5) aimZ = dirZ * (HALF_L + 0.12 + Math.random() * 0.2);
+    else aimX = (Math.random() < 0.5 ? -1 : 1) * (HALF_W + 0.12 + Math.random() * 0.2);
+  }
 
   ball.p[2] = padZ + dirZ * (BALL_R + 0.005);
   launch(aimX, aimZ, T);
@@ -1291,6 +1305,7 @@ function hitByPaddle(pad, padZ, isMe) {
 
   game.lastHit = isMe ? "me" : "cpu";
   game.bounceSide = null;
+  if (isMe) cpuReadsShot();
   game.rallyCount++;
   pad.swing = 1;
   fx.shake = Math.min(1, fx.shake + 0.55);
@@ -1334,19 +1349,21 @@ function step(dt) {
     }
   }
 
-  // paddles
-  if (ball.v[2] > 0 && prevZ < PLAYER_Z && ball.p[2] >= PLAYER_Z - BALL_R) {
-    if (game.lastHit !== "me") hitByPaddle(me, PLAYER_Z, true);
+  // paddles: כדור שלא נגע בשולחן אצל מי שמקבל אותו הוא אאוט, ולא מחזירים אותו
+  if (ball.v[2] > 0 && prevZ < PLAYER_Z && ball.p[2] >= PLAYER_Z - BALL_R && game.lastHit !== "me") {
+    if (game.bounceSide !== "me") { scorePoint("me"); return; }
+    hitByPaddle(me, PLAYER_Z, true);
   }
-  if (ball.v[2] < 0 && prevZ > CPU_Z && ball.p[2] <= CPU_Z + BALL_R) {
-    if (game.lastHit !== "cpu") hitByPaddle(cpu, CPU_Z, false);
+  if (ball.v[2] < 0 && prevZ > CPU_Z && ball.p[2] <= CPU_Z + BALL_R && game.lastHit !== "cpu") {
+    if (game.bounceSide !== "cpu") { scorePoint("cpu"); return; }
+    hitByPaddle(cpu, CPU_Z, false);
   }
 
-  // out of play
-  if (ball.p[2] > PLAYER_Z + 0.35) { scorePoint("cpu"); return; }
-  if (ball.p[2] < CPU_Z - 0.35) { scorePoint("me"); return; }
-  if (ball.p[1] < -0.55) { scorePoint(ball.p[2] > 0 ? "cpu" : "me"); return; }
-  if (Math.abs(ball.p[0]) > HALF_W + 0.9) { scorePoint(game.lastHit === "me" ? "cpu" : "me"); }
+  // out of play: מי שהכדור שלו נגע בצד של היריב מרוויח את הנקודה, אחרת הוא מפסיד אותה
+  if (ball.p[2] > PLAYER_Z + 0.35 || ball.p[2] < CPU_Z - 0.35 || ball.p[1] < -0.55 || Math.abs(ball.p[0]) > HALF_W + 0.9) {
+    const other = game.lastHit === "me" ? "cpu" : "me";
+    scorePoint(game.bounceSide === other ? game.lastHit : other);
+  }
 }
 
 /* -------------------------------------------------------- ai/aim ---- */
@@ -1400,21 +1417,33 @@ function updateOpponent(dt) {
   if (game.mode === "local") updateP2(dt); else updateCpu(dt);
 }
 
+// הבוט רואה מכה: מחליט פעם אחת כמה הוא טועה בכדור הזה. כדור רחוק או חילוף ארוך קשים לו יותר.
+function cpuReadsShot() {
+  const d = DIFFS[game.diff], hit = predictBallX(CPU_Z);
+  const far = hit ? Math.abs(hit.x - cpu.x) : 0;
+  const bell = () => { let g = 0; for (let i = 0; i < 6; i++) g += Math.random(); return (g - 3) / 0.707; };   // רוב הטעויות קטנות
+  const size = d.err * (1 + far * 0.4) * (1 + Math.min(game.rallyCount, 30) * 0.03);
+  cpu.miss = bell() * size;
+  cpu.missY = bell() * size * 0.5;
+  cpu.wait = d.react;
+}
+
 function updateCpu(dt) {
   const d = DIFFS[game.diff];
   const incoming = game.phase === "rally" && ball.v[2] < 0 && game.lastHit === "me";
 
-  cpu.think -= dt;
   if (incoming) {
-    if (cpu.think <= 0) {
+    cpu.wait -= dt;
+    if (cpu.wait <= 0) {
       const hit = predictBallX(CPU_Z);
       if (hit) {
-        cpu.tx = clamp(hit.x + (Math.random() - 0.5) * d.err, -HALF_W - 0.22, HALF_W + 0.22);
-        cpu.ty = clamp(hit.y, 0.05, 0.55);
+        cpu.tx = clamp(hit.x + cpu.miss, -HALF_W - 0.22, HALF_W + 0.22);
+        cpu.ty = clamp(hit.y + cpu.missY, 0.05, 0.55);
       }
-      cpu.think = (1 - d.react) * 0.22;
     }
-  } else if (game.phase !== "rally") {
+  } else if (game.phase === "rally") {
+    cpu.tx = lerp(cpu.tx, 0, dt * 1.6);   // אחרי המכה הוא חוזר לכיוון האמצע
+  } else {
     cpu.tx = lerp(cpu.tx, 0, dt * 2);
     cpu.ty = lerp(cpu.ty, 0.16, dt * 2);
   }
